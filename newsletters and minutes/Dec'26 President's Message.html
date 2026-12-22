@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>President's Message — December 2026 | West Seattle Golf Club</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0f1f33;
+      --forest: #1a4d2e;
+      --gold: #a8852a;
+      --cream: #f7f5f0;
+      --white: #ffffff;
+      --text-body: #3a3a3a;
+      --text-muted: #888;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Source Sans 3', sans-serif;
+      background: var(--cream);
+      color: var(--text-body);
+      min-height: 100vh;
+    }
+    header {
+      background: var(--navy);
+      padding: 1.25rem 2rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    header a {
+      color: rgba(255,255,255,0.6);
+      text-decoration: none;
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      transition: color 0.2s;
+    }
+    header a:hover { color: var(--white); }
+    header span { color: rgba(255,255,255,0.3); }
+    main {
+      max-width: 720px;
+      margin: 4rem auto;
+      padding: 0 2rem;
+    }
+    .meta {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+    .tag {
+      font-size: 0.65rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--forest);
+      font-weight: 600;
+    }
+    .date {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem;
+      color: var(--navy);
+      line-height: 1.25;
+      margin-bottom: 2.5rem;
+    }
+    .letter {
+      background: var(--white);
+      border: 1px solid rgba(10,22,40,0.08);
+      padding: 3rem;
+      line-height: 1.85;
+      font-size: 1rem;
+    }
+    .letter p { margin-bottom: 1.5rem; }
+    .letter p:last-child { margin-bottom: 0; }
+    .letter .aside {
+      font-style: italic;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+    .letter h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem;
+      color: var(--navy);
+      margin: 2.5rem 0 1.25rem;
+    }
+    .bracket {
+      list-style: none;
+      margin: 0 0 1.5rem;
+      padding: 1.25rem 1.5rem;
+      border-left: 3px solid var(--gold);
+      background: rgba(168,133,42,0.05);
+    }
+    .bracket li {
+      padding: 0.4rem 0;
+      font-weight: 600;
+      color: var(--navy);
+    }
+    .bracket li:not(:last-child) {
+      border-bottom: 1px solid rgba(10,22,40,0.06);
+    }
+    .bracket li span {
+      font-weight: 400;
+      color: var(--text-muted);
+      padding: 0 0.5rem;
+    }
+    .signature {
+      margin-top: 2rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(10,22,40,0.08);
+      font-weight: 600;
+      color: var(--navy);
+    }
+    footer {
+      text-align: center;
+      padding: 3rem 2rem;
+      color: var(--text-muted);
+      font-size: 0.8rem;
+    }
+    footer a { color: var(--forest); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    .quote {
+      margin: 0 0 1.5rem;
+      padding: 1.5rem 1.75rem;
+      border-left: 3px solid var(--forest);
+      background: rgba(26,77,46,0.04);
+      font-size: 0.98rem;
+    }
+    .quote p { margin-bottom: 1.25rem; }
+    .quote p:last-child { margin-bottom: 0; }
+    .quote-credit {
+      display: block;
+      margin-bottom: 1.5rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+    .roster {
+      list-style: none;
+      margin: 0 0 1.5rem;
+      padding: 1.25rem 1.5rem;
+      border-left: 3px solid var(--gold);
+      background: rgba(168,133,42,0.05);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 0.35rem 1.5rem;
+    }
+    .roster li {
+      padding: 0.25rem 0;
+      font-weight: 600;
+      color: var(--navy);
+      font-size: 0.9rem;
+    }
+    .schedule {
+      list-style: none;
+      margin: 0 0 1.5rem;
+      padding: 0;
+    }
+    .schedule li {
+      padding: 0.5rem 0;
+      border-bottom: 1px solid rgba(10,22,40,0.06);
+      font-size: 0.95rem;
+    }
+    .schedule li:last-child { border-bottom: none; }
+    .schedule li strong { color: var(--navy); }
+    .letter a { color: var(--forest); }
+    .shoutouts {
+      margin: 0 0 1.5rem;
+      padding-left: 1.5rem;
+    }
+    .shoutouts li { margin-bottom: 1.1rem; padding-left: 0.25rem; }
+    .shoutouts li::marker { color: var(--gold); font-weight: 600; }
+    .stats {
+      list-style: none;
+      margin: 0 0 1.5rem;
+      padding: 1.25rem 1.5rem;
+      border-left: 3px solid var(--gold);
+      background: rgba(168,133,42,0.05);
+    }
+    .stats li {
+      padding: 0.5rem 0;
+      font-size: 0.95rem;
+    }
+    .stats li:not(:last-child) {
+      border-bottom: 1px solid rgba(10,22,40,0.06);
+    }
+    .photo {
+      margin: 0 0 1.5rem;
+    }
+    .photo img { width: 100%; display: block; }
+    .photo figcaption, .photo-grid figcaption {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 0.5rem;
+      line-height: 1.5;
+    }
+    .photo-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+      margin: 0 0 1.5rem;
+    }
+    .photo-grid figure { margin: 0; }
+    .photo-grid img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; }
+    @media (max-width: 768px) {
+      .letter { padding: 2rem 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <a href="../index.html">← Back to WSGC</a>
+  <span>/</span>
+  <a href="../index.html#news">News &amp; Updates</a>
+</header>
+
+<main>
+  <div class="meta">
+    <span class="tag">President's Message</span>
+    <span class="date">December 2026</span>
+  </div>
+  <h1>2026 Year-End Report and the New Fox Hunt</h1>
+
+  <div class="letter">
+    <p>One more year-end report, and ambitious plans for a great 2027 golf season!</p>
+
+    <h2>Club Elections</h2>
+
+    <p>Club elections were held. The results overwhelmingly favored current incumbents (the board ran unopposed). Although there were new candidates for directorships, the three expiring directors — Mark Sullivan, Brendan Hopps and Chandler St. Louis — all retained their positions. Thank you for voting.</p>
+
+    <h2>Christmas Banquet</h2>
+
+    <p>The Christmas club banquet on December 19th was delightful, thanks to the delicious spread from the two Jakes and their kitchen team including Carrie, Taryn &amp; Zac, while Dan Barker slung libations out of the Fox Den. What a great service staff!</p>
+
+    <p>The Dan Kramlich jazz trio set the festive mood majestically, while many lucky raffle winners emptied the pro shop of gifts for their favorite golfers. Over 110 people attended. Thank you also to Colin Gants and his staff.</p>
+
+    <h2>December Match Play</h2>
+
+    <p>A few match play events ended in December: the first donnybrook was a Gants family heavyweight bout between the familiar team of brothers Garrett &amp; Beau versus their older sister India Gants &amp; partner Megan DeFaccio. Needless to say our head pro and his wife, along with Tournament Director Aron DeFaccio, were spotted in the gallery and were not disappointed by the drama. India &amp; Megan jumped out to a 3 up lead at the turn, and held on to a 1 up lead through 17 holes despite a flurry of birdies (8 under on the back nine) by the Gants brothers. In fact, Garrett chipped in on 18 from an area close to the cart path akin to his dad's office. However, his proficient sister knocked in her 5th birdie putt to ice the match and remind her siblings who's boss! I'm told that was a career high, as it would be for most of us. Bravo!</p>
+
+    <p>The other big match finishing that last sunny day was the President's Cup final featuring two enthusiastic golf addicts: Fox carver/artist Nicole Stone versus Fox Den veteran bartender Dan Barker. Dan also slayed the course with 5 birdies to win 5 up, adding more hardware to his resume. No shame for Nicole, as she was the first woman to advance to a club singles match play final, losing only to a guy who averages 220 rounds annually. Kudos to all!</p>
+
+    <h2>Coming in 2027: The Fox Hunt</h2>
+
+    <p>Our 2027 calendar will roll out pretty soon. One major addition we are super stoked about is intraclub <em>team</em> golf. Let me explain the genesis of the new "<strong><em>The Fox Hunt</em></strong>":</p>
+
+    <p>Noticing that many golfers love the formats of the Ryder, President's, Walker and Solheim Cups (&amp; locally, the Seattle Cup), but rarely get to play in these formats, it was apparent that West Seattle, with our robust and enthusiastic membership, could build an internal team match play golf competition.</p>
+
+    <p>Add the excitement and teambuilding of an NFL style draft, where players (members) are picked onto one of the four franchises/teams, and boom, the West Seattle Golf Club will have spirited team golf this March.</p>
+
+    <p>Rosters will be capped at approx. 20-25 players per team; there will be 4 teams and 64 players will be activated for each day of matches.</p>
+
+    <p>The Fox Hunt draft itself will be an inclusive event, slated for <strong>Friday, February 26th, 2027</strong>. Details on sign-ups, formats, team names and colors, etc., will all be forthcoming in the new year.</p>
+
+    <p>I will share my picks for <em>The Fox Hunt</em> franchise co-captains as follows:</p>
+
+    <ol class="shoutouts">
+      <li>Seattle Cup Captains <strong>Patrick DiStefano &amp; Aron DeFaccio</strong></li>
+      <li>Fox Den Bartenders <strong>Dan Barker &amp; Scott Starkey</strong></li>
+      <li>Handicap Chair <strong>Garrett Gants</strong> with brother &amp; Secretary <strong>Beau Gants</strong></li>
+      <li>Three-time Club Champion <strong>Andrew Coghill</strong> &amp; (yours truly) <strong>Ted Irwin</strong></li>
+    </ol>
+
+    <p>Feel free to start lobbying captains, hiring agents, and dreaming about catching that elusive fox!</p>
+
+    <p>Happy holidays to all,</p>
+
+    <div class="signature">— Ted Irwin, President</div>
+  </div>
+</main>
+
+<footer>
+  <p><a href="../index.html">West Seattle Golf Club</a> &nbsp;·&nbsp; Est. 1940</p>
+</footer>
+
+</body>
+</html>

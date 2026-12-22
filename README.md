@@ -16,7 +16,7 @@ This is a static single-page website built with no frameworks or build tools. Ev
 | **Hero** | Full-viewport landing area with staggered fade-in animations and CTA buttons |
 | **About** | Club history, member stats, embedded YouTube video, scrollable history photo carousel, and board of directors |
 | **Course** | Course overview, feature cards, and an expandable accordion of 18+ historical tidbits |
-| **Events** | 2026 tournament schedule (17 events) with auto-scroll to the next upcoming event and a LiveTourney registration link |
+| **Events** | Tournament schedule (currently a "2027 calendar to be announced" notice) with auto-scroll to the next upcoming event and a LiveTourney registration link |
 | **Gallery** | Touch/drag swipeable photo carousel |
 | **Membership** | Membership tiers (Individual, Family, Junior) with dues and a join CTA |
 | **News** | Club announcements and newsletter highlights |
@@ -28,7 +28,7 @@ This is a static single-page website built with no frameworks or build tools. Ev
 - Mobile slide-out navigation with overlay backdrop
 - 3 horizontal carousels (history, events, gallery) with touch/drag and button navigation
 - Expandable tidbits accordion (show/hide entire list + individual item toggle)
-- Auto-scroll events carousel to the first upcoming 2026 event on load
+- Auto-scroll events carousel to the first upcoming event on load
 - IntersectionObserver scroll-reveal animations on all major content blocks
 - Smooth scroll for all in-page nav links
 - Board of directors email links (mailto)
