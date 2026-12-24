@@ -123,10 +123,10 @@ All interactive cards use:
 ### `#events`
 
 - **LiveTourney banner**: External link to tournament registration platform
-- **Events carousel** (`.events-carousel`): event cards, or the `.events-tba` notice when the season's calendar isn't out yet (delete the notice when adding cards; the 2026 cards are in git history)
+- **Events carousel** (`.events-carousel`): event cards, with an undated "rest of the calendar to be announced" card kept last until the season's calendar is out (the 2026 cards are in git history)
   - Each card has a `data-date="YYYY-MM-DD"` attribute
   - Cards have emoji icons, gradient backgrounds, month/day badge, type label
-  - On page load, the carousel auto-scrolls to the first event with a date >= today, or to the last event if all have passed
+  - On page load, the carousel auto-scrolls to the first event with a date >= today, or to the last card if all have passed
 
 ### `#gallery`
 

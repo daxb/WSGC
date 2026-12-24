@@ -16,7 +16,7 @@ This is a static single-page website built with no frameworks or build tools. Ev
 | **Hero** | Full-viewport landing area with staggered fade-in animations and CTA buttons |
 | **About** | Club history, member stats, embedded YouTube video, scrollable history photo carousel, and board of directors |
 | **Course** | Course overview, feature cards, and an expandable accordion of 18+ historical tidbits |
-| **Events** | Tournament schedule (currently a "2027 calendar to be announced" notice) with auto-scroll to the next upcoming event and a LiveTourney registration link |
+| **Events** | Tournament schedule (2027 events so far, plus a "full calendar to be announced" card) with auto-scroll to the next upcoming event and a LiveTourney registration link |
 | **Gallery** | Touch/drag swipeable photo carousel |
 | **Membership** | Membership tiers (Individual, Family, Junior) with dues and a join CTA |
 | **News** | Club announcements and newsletter highlights |
